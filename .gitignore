@@ -1,0 +1,18 @@
+# Dependencias
+node_modules/
+
+# Build de Vite
+dist/
+dist-ssr/
+*.zip
+
+# Logs
+*.log
+npm-debug.log*
+
+# Entorno y sistema
+.env
+.env.local
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
